@@ -1,8 +1,8 @@
-# Citadel License v2
+# Citadel License v2.0
 
-**RELEASE CANDIDATE 1 · STAGE 6 · 16 DECEMBER 2026 · FOR AUTHOR REVIEW ONLY**
+**Official English edition · Version 2.0**
 
-> This text is a proposal for review. It has not been adopted or released. It grants no rights in music, this text or the repository. Do not use this candidate to license a work. The provisions and example notice below describe the proposed edition only.
+[Official repository](https://github.com/veryrealeternaldoom/citadel-license-v2)
 
 ## 1. Purpose and application
 
@@ -146,9 +146,9 @@ Correction addresses the specific breach. It supplies no missing authority, eras
 
 ---
 
-## Work information · example for a future official edition
+## Work information · optional example
 
-**Review example only. Do not apply this candidate to music.** This format is optional. The information can be presented in another form consistent with §§3 and 7.
+This format is optional. The information can be presented in another form consistent with §§3 and 7.
 
 > **Title** — [Work title]
 >
@@ -156,7 +156,7 @@ Correction addresses the specific breach. It supplies no missing authority, eras
 >
 > **Composer credit** — [Chosen names or pseudonyms, respecting each choice of anonymity]
 >
-> **License** — Citadel License [exact official edition]
+> **License** — Citadel License v2.0
 >
 > **Source music, if adapted** — [Identify each source Work and the new musical contributions, with credits under §7.1]
 >

@@ -1,16 +1,16 @@
-# Citadel License v2 · Practical guide to RC1
+# Citadel License v2.0 · Practical guide
 
-[Read the candidate](CITADEL_LICENSE_V2_RC1.md) · [Open legal questions](README.md#open-legal-questions)
+[Read Citadel License v2.0](CITADEL_LICENSE_V2_0.md) · [Open legal questions](README.md#open-legal-questions)
 
-**No release yet.** The proposal grants no rights. The steps below describe how the proposed rules would work after an authorized release. They do not license music, validate a service or create further obligations.
+This guide illustrates Citadel License v2.0. The license text governs. The examples do not license music, validate a service or add obligations.
 
 ## Before the first presentation
 
 1. Identify the exact composition, arrangement, performance and recording you intend to cover. A score and its master can have different owners and different first events. A leak alone does not use up the first authorized public presentation.
-2. Map who can grant each act listed in §4.1 of the proposed text. Include performers, producers, co-writers, earlier licenses, samples and collective mandates. A representative needs authority covering the actual acts. An edition label alone cannot establish it.
+2. Map who can grant each act listed in §4.1 of the license. Include performers, producers, co-writers, earlier licenses, samples and collective mandates. A representative needs authority covering the actual acts. An edition label alone cannot establish it.
 3. Check the proposed combination against every source. One mix needs terms that can all be honored together. Two distinct tracks may share an album while retaining different terms if every applicable condition is met.
 4. Confirm that required authority is documented and local formalities are met. Keep private identity evidence separate from public credit. Leave disputed music unpublished. Check early enough to reduce the risk of finishing a Remix that cannot lawfully be presented.
-5. Show the Work and exact edition at the first authorized presentation. Verify the proposed source of any official text and who issued it. Filled-in information cannot insert an exception. The Stage 6 review copy is not an official edition.
+5. Show the Work and exact edition at the first authorized presentation. Check the exact edition against the [official repository](https://github.com/veryrealeternaldoom/citadel-license-v2). Filled-in information cannot insert an exception. The earlier review candidate grants no rights.
 
 ## A private rights record
 
@@ -29,9 +29,9 @@ This optional worksheet is an evidence aid. It is not a required registry, a con
 
 ## Credit across versions
 
-Example with invented names for a future official edition, assuming the source composer chose a pseudonym and another contributor chose anonymity.
+Example with invented names for this edition, assuming the source composer chose a pseudonym and another contributor chose anonymity.
 
-> *Night Ferry (Harbor Mix)* — New music by Lark. Based on *Night Ferry* by Tideglass. Citadel License [applicable official edition].
+> *Night Ferry (Harbor Mix)* — New music by Lark. Based on *Night Ferry* by Tideglass. Citadel License v2.0.
 
 Respect the anonymous contributor’s choice. Add other required sources and contributions as applicable. An unchanged public repost or a public performance also needs credit. A link helps but is optional. An edition label alone is insufficient for public credit.
 
@@ -81,4 +81,4 @@ Mention the relevant editions separately if scope could be unclear. Accurate alt
 
 ## Checks outside the text
 
-The candidate does not decide governing law, who owns an actual recording or whether a court will enforce a condition. For a real release, examine rights, signatures and form, compulsory payments, statutory exceptions, evidence of acceptance, identity and local consumer and liability protections. A CL label alone cannot establish them. No service has been cleared. See the [open legal questions](README.md#open-legal-questions).
+The license does not select a governing law or decide who owns an actual recording or whether a court will enforce a condition. For a real release, examine rights, signatures and form, compulsory payments, statutory exceptions, evidence of acceptance, identity and local consumer and liability protections. A CL label alone cannot establish them. No service has been cleared. See the [open legal questions](README.md#open-legal-questions).
